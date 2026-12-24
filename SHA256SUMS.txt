@@ -1,2 +1,2 @@
-8db18dfcb7e3460d20dd90fdaed7c5803245bc4013d25ad0e0657d00c1f04c77  Zonely-AFK-Linux.zip
-c2b9b79f519c416c6b65a9e746bbbaa465556a297e265acdd203e9b3da4af553  Zonely-AFK-Windows.zip
+4619fb877c8a58f070a8d59ab4e0861df424c491dc2bc06ce8eb9895f2bc191b  Zonely-AFK-Linux.zip
+536e5634d14e636f223bd97108af126165a7e830881b5128452eab4dfdc2358c  Zonely-AFK-Windows.zip
