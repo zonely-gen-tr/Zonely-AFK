@@ -1,0 +1,17 @@
+{
+  "name": "zonely-minecraft-afk-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft AFK bot service for Zonely",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/bot-manager.js && node --check src/store.js && node --check src/config.js && node --check src/auth.js && node --check src/panel.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mineflayer": "^4.20.1",
+    "prismarine-viewer": "^1.33.0",
+    "ws": "^8.17.1"
+  }
+}
